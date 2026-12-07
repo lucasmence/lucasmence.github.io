@@ -7,21 +7,33 @@
   var translations = {
     br: {
       // index.html
-      "meta-title": "LUCAS VINICIUS | ARQUITETO DE SOFTWARE",
-      "meta-description": "Desenvolvedor com mais de 12 anos de experiência em web, desktop, DevOps e desenvolvimento de jogos.",
-      "page-title": "LUCAS VINICIUS | ARQUITETO DE SOFTWARE",
-      "subtitle": "ARQUITETO DE SOFTWARE",
-      "description": "Desenvolvedor com mais de 12 anos de experiência. Trabalhei com devops, web, mobile e gamedev. Atualmente trabalho com React/Node.js e gamedev em C++.",
-      "contact-title": "CONTATO",
+      "meta-title": "LUCAS VINICIUS | ARQUITETO DE SOFTWARE, DEVOPS E SRE",
+      "meta-description": "Desenvolvedor backend e arquiteto de software com mais de 10 anos de experiência no mercado.",
+      "page-title": "LUCAS VINICIUS | ARQUITETO DE SOFTWARE, DEVOPS E SRE",
+      "subtitle": "ARQUITETO DE SOFTWARE, DEVOPS E SRE",
+      "description": "Oi, me chamo Lucas, Desenvolvedor Backend e Arquiteto de Software com mais de 10 anos de experiência no mercado. Já trabalhei também com desktop, mobile e gamedev. Atualmente, trabalho com SRE e aplicações Web.",
       "link-email": "EMAIL",
       "link-home": "INÍCIO",
-      "pages-title": "PÁGINAS",
-      "btn-resume": "CURRÍCULO",
       "btn-projects": "PROJETOS",
+
+      // technical skills
+      "skills-title": "COMPETÊNCIAS TÉCNICAS",
+      "skill-languages": "Linguagens — C++ (5+ anos), TypeScript (5+ anos), Python (5+ anos), Java (3 anos)",
+      "skill-managers": "Gerenciadores — CMake, npm, git, Maven",
+      "skill-tools": "Ferramentas — Visual Studio, Google Docs, IntelliJ/Android Studio, Unity, Slack, Trello, Eclipse, JIRA, Unix/Linux",
+      "skill-databases": "Bancos de dados — MySQL, Postgres, MongoDB e Cassandra",
+      "skill-cloud": "Cloud e Infraestrutura — expertise em AWS, GCP e Azure.",
+      "skill-iac": "Experiência com IaC — Terraform e Ansible.",
+      "skill-cicd": "Pipelines de CI/CD — GitHub Actions, Jenkins e GitLab CI/CD.",
+      "skill-containers": "Containerização — Docker, Podman e Kubernetes.",
+      "skill-observability": "Observabilidade e Monitoramento — Prometheus, Grafana e Datadog.",
 
       // projects/index.html
       "projects-title": "PROJETOS",
-      "projects-meta-title": "LUCAS VINICIUS | ARQUITETO DE SOFTWARE | PROJETOS",
+      "projects-meta-title": "LUCAS VINICIUS | ARQUITETO DE SOFTWARE, DEVOPS E SRE | PROJETOS",
+      "group-personal": "PROJETOS PESSOAIS",
+      "group-worked": "PROJETOS QUE TRABALHEI",
+      "proj-kaizen-now-desc": "Desenvolvido automação de CI/CD, além de IaC e bateria de testes automatizada.",
       "proj-boltcraft-desc": "Projeto onde estudei geração procedural de mapas, árvores de talentos e sistemas de armas (SFML e C++). Gratuito no itch.io.",
       "proj-protocol-desc": "Jogo de sobrevivência pós-apocalíptico contra zumbis (SFML e C++). Gratuito no itch.io.",
       "proj-wizardry-desc": "Jogo multiplayer 1v1 que usa os próprios sockets UDP da SFML para jogabilidade online (SFML e C++).<br/>Gratuito no itch.io.",
@@ -29,12 +41,7 @@
       "proj-realm-desc": "Meu próprio editor de mapas personalizado para meus jogos (SFML e C++). Em breve no GitHub.",
       "proj-notacerta-desc": "Aplicação online para emissão de notas fiscais (React e Node.js).",
       "proj-bestzap-desc": "Aplicativo de mensagens que usa uma biblioteca WhatsApp para gerenciamento e automação (React e Node.js).",
-      "references-title": "Referências",
-
-      // resume/index.html
-      "resume-title": "CURRÍCULO",
-      "resume-meta-title": "LUCAS VINICIUS | ARQUITETO DE SOFTWARE | CURRÍCULO",
-      "resume-pdf": "assets/br/LucasVinicius-Curriculo-2026.pdf"
+      "references-title": "Referências"
     }
   };
 

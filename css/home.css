@@ -15,6 +15,7 @@
   --muted: #8a8a8a;
   --accent: #ffeb3b;
   --border: #1f1f1f;
+  --stripe: #171717;
 }
 
 * {
@@ -34,7 +35,7 @@ body {
 
   font-family: "8bitoperator JVE", monospace;
   font-size: 24px;
-  line-height: 1.65;
+  line-height: 1.45;
   letter-spacing: 0.02em;
 
   /* keep pixel edges sharp */
@@ -44,35 +45,18 @@ body {
 }
 
 .container {
-  max-width: 720px;
+  max-width: 900px;
   margin: 0 auto;
-  padding: 32px 20px 64px;
+  padding: 16px 20px 28px;
 }
 
 header {
-  margin-top: 48px;
-  margin-bottom: 24px;
-}
-
-.avatar {
-  width: 88px;
-  height: 88px;
-  margin-bottom: 16px;
-  border: 1px solid var(--border);
-  border-radius: 50%;
-  overflow: hidden;
-  background: #0a0a0a;
-}
-
-.avatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
+  margin-top: 12px;
+  margin-bottom: 34px;
 }
 
 h1 {
-  margin: 0 0 8px;
+  margin: 0 0 6px;
   font-size: 48px;
   font-weight: normal;
   line-height: 1.2;
@@ -84,24 +68,49 @@ h1 {
   color: var(--muted);
 }
 
+
+
 .section {
-  margin-top: 28px;
-  padding-top: 20px;
+  margin-top: 14px;
+  padding-top: 10px;
   border-top: 1px solid var(--border);
 }
 
 .section-title {
-  margin-bottom: 12px;
+  margin-bottom: 8px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 .section p {
-  margin-bottom: 14px;
+  margin-bottom: 10px;
 }
 
 .section p:last-child {
   margin-bottom: 0;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 32px;
+}
+
+.skills-list {
+  list-style: none;
+  display: grid;
+  gap: 2px;
+  align-content: start;
+}
+
+.skills-list li {
+  padding: 5px 12px 5px 16px;
+  border-left: 1px solid var(--border);
+}
+
+/* alternating rows so each column reads as a zebra table */
+.skills-list li:nth-child(even) {
+  background: var(--stripe);
 }
 
 a {
@@ -125,22 +134,10 @@ a:focus-visible {
   gap: 16px 24px;
 }
 
-.pages {
-  list-style: none;
-}
-
-.pages li {
-  padding: 10px 0;
-  border-top: 1px solid var(--border);
-}
-
-.pages li:first-child {
-  border-top: 0;
-  padding-top: 0;
-}
-
-.pages a {
-  font-weight: normal;
+@media (max-width: 640px) {
+  .skills {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 480px) {
@@ -155,4 +152,5 @@ a:focus-visible {
   h1 {
     font-size: 32px;
   }
+
 }
